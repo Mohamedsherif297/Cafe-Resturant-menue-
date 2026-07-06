@@ -1,0 +1,50 @@
+.favorites-view {
+  padding-top: 40px;
+  padding-bottom: 96px;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.favorites-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  border-radius: var(--radius-lg);
+  border: 1.5px dashed var(--border-color);
+  background: var(--card-bg);
+}
+
+.empty-heart-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  animation: pulse-subtle 2s infinite alternate ease-in-out;
+  display: inline-block;
+  opacity: 0.7;
+}
+
+.favorites-empty h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.favorites-empty p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  max-width: 380px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 480px) {
+  .favorites-view {
+    padding-bottom: 64px;
+  }
+}

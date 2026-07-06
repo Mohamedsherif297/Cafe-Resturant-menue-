@@ -1,0 +1,416 @@
+{
+  "restaurant": {
+    "name": "L'Ambroisie",
+    "slogan": "Artisanal culinary craft with contemporary elegance",
+    "description": "Inspired by Mediterranean traditions and modern gastronomy. Every plate tells a story of select ingredients and meticulous preparation.",
+    "hours": "Mon - Sun: 11:00 AM - 10:00 PM",
+    "location": "42 Rue Saint-Louis, Paris, France",
+    "contact": "+33 1 43 26 00 00"
+  },
+  "categories": [
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "icon": "breakfast",
+      "description": "Morning artisans and fresh brews"
+    },
+    {
+      "id": "lunch",
+      "name": "Lunch",
+      "icon": "lunch",
+      "description": "Light, vibrant, and energetic bites"
+    },
+    {
+      "id": "dinner",
+      "name": "Dinner",
+      "icon": "dinner",
+      "description": "Meticulous entrees and evening pairings"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "icon": "beverages",
+      "description": "Refreshing botanicals and artisanal elixirs"
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "icon": "desserts",
+      "description": "Exquisite sweet finishes by our pastry chef"
+    }
+  ],
+  "meals": [
+    {
+      "id": "avocado-toast",
+      "name": "Artisanal Avocado Toast",
+      "description": "Sourdough bread toasted with olive oil, mashed Haas avocado, heirloom cherry tomatoes, radishes, and a sprinkle of organic microgreens and chili flakes.",
+      "price": 16.50,
+      "rating": 4.8,
+      "prepTime": 10,
+      "calories": 380,
+      "categoryId": "breakfast",
+      "images": ["avocado-toast-1", "avocado-toast-2", "avocado-toast-3"],
+      "ingredients": [
+        "Sourdough Bread",
+        "Haas Avocado",
+        "Heirloom Tomatoes",
+        "Watermelon Radish",
+        "Chili Flakes",
+        "Organic Microgreens",
+        "Cold-pressed Olive Oil"
+      ],
+      "nutrition": {
+        "protein": "9g",
+        "carbs": "34g",
+        "fat": "22g",
+        "fiber": "11g"
+      },
+      "tags": ["Vegetarian", "Vegan", "Healthy", "Best Seller"],
+      "isVegetarian": true,
+      "isVegan": true,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": false,
+      "isChefRecommended": false,
+      "isAvailable": true,
+      "suggestedMeals": ["brioche-toast", "mango-smoothie", "kale-salad"]
+    },
+    {
+      "id": "brioche-toast",
+      "name": "French Brioche French Toast",
+      "description": "Thick-cut house brioche soaked in vanilla bean custard, pan-griddled to golden brown. Served with organic maple syrup, fresh berries, and vanilla whipped mascarpone.",
+      "price": 18.00,
+      "rating": 4.9,
+      "prepTime": 15,
+      "calories": 620,
+      "categoryId": "breakfast",
+      "images": ["brioche-toast-1", "brioche-toast-2", "brioche-toast-3"],
+      "ingredients": [
+        "House Brioche",
+        "Vanilla Bean Custard",
+        "Mascarpone Cheese",
+        "Fresh Strawberries",
+        "Blueberries",
+        "Organic Maple Syrup",
+        "Powdered Sugar"
+      ],
+      "nutrition": {
+        "protein": "12g",
+        "carbs": "74g",
+        "fat": "28g",
+        "fiber": "4g"
+      },
+      "tags": ["Vegetarian", "Sweet", "Classic"],
+      "isVegetarian": true,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": false,
+      "isNewest": true,
+      "isChefRecommended": true,
+      "isAvailable": true,
+      "suggestedMeals": ["avocado-toast", "cold-brew-tonic", "chocolate-mousse"]
+    },
+    {
+      "id": "kale-salad",
+      "name": "Tuscan Harvest Kale Salad",
+      "description": "Finely shredded organic dinosaur kale, toasted pine nuts, shaved pecorino romano, dried cranberries, and crisp gala apples, tossed in our signature citrus shallot vinaigrette.",
+      "price": 15.00,
+      "rating": 4.7,
+      "prepTime": 8,
+      "calories": 290,
+      "categoryId": "lunch",
+      "images": ["kale-salad-1", "kale-salad-2", "kale-salad-3"],
+      "ingredients": [
+        "Organic Dinosaur Kale",
+        "Pine Nuts",
+        "Pecorino Romano",
+        "Dried Cranberries",
+        "Gala Apples",
+        "Shallots",
+        "Lemon Juice"
+      ],
+      "nutrition": {
+        "protein": "7g",
+        "carbs": "21g",
+        "fat": "18g",
+        "fiber": "6g"
+      },
+      "tags": ["Vegetarian", "Gluten-Free", "Light"],
+      "isVegetarian": true,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": false,
+      "isNewest": false,
+      "isAvailable": true,
+      "suggestedMeals": ["turkey-club", "avocado-toast", "mango-smoothie"]
+    },
+    {
+      "id": "turkey-club",
+      "name": "Smoked Turkey & Avocado Club",
+      "description": "Applewood smoked turkey breast, crispy bacon, sliced Haas avocado, butter lettuce, heirloom tomatoes, and tarragon aioli on toasted artisanal multigrain bread.",
+      "price": 19.50,
+      "rating": 4.8,
+      "prepTime": 12,
+      "calories": 540,
+      "categoryId": "lunch",
+      "images": ["turkey-club-1", "turkey-club-2", "turkey-club-3"],
+      "ingredients": [
+        "Smoked Turkey Breast",
+        "Applewood Bacon",
+        "Haas Avocado",
+        "Butter Lettuce",
+        "Heirloom Tomato",
+        "Tarragon Aioli",
+        "Multigrain Bread"
+      ],
+      "nutrition": {
+        "protein": "32g",
+        "carbs": "41g",
+        "fat": "24g",
+        "fiber": "8g"
+      },
+      "tags": ["Savory", "High-Protein", "Best Seller"],
+      "isVegetarian": false,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": false,
+      "isAvailable": true,
+      "suggestedMeals": ["kale-salad", "cold-brew-tonic", "lemon-tart"]
+    },
+    {
+      "id": "margherita-pizza",
+      "name": "Artisanal Margherita Pizza",
+      "description": "Slow-fermented sourdough crust topped with house San Marzano tomato sauce, fresh buffalo mozzarella, organic basil leaves, and a drizzle of extra virgin olive oil.",
+      "price": 22.00,
+      "rating": 4.9,
+      "prepTime": 14,
+      "calories": 710,
+      "categoryId": "dinner",
+      "images": ["margherita-pizza-1", "margherita-pizza-2", "margherita-pizza-3"],
+      "ingredients": [
+        "Sourdough Crust",
+        "San Marzano Tomatoes",
+        "Buffalo Mozzarella",
+        "Fresh Basil",
+        "Extra Virgin Olive Oil",
+        "Sea Salt"
+      ],
+      "nutrition": {
+        "protein": "26g",
+        "carbs": "82g",
+        "fat": "29g",
+        "fiber": "4g"
+      },
+      "tags": ["Vegetarian", "Classic", "Stone Baked"],
+      "isVegetarian": true,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": false,
+      "isAvailable": true,
+      "suggestedMeals": ["truffle-pasta", "steak", "lemon-tart"]
+    },
+    {
+      "id": "truffle-pasta",
+      "name": "Spicy Seafood Truffle Fettuccine",
+      "description": "House-made egg fettuccine tossed in a white wine garlic sauce with wild tiger shrimp, sea scallops, a hint of Calabrian chili paste, finished with shaved black winter truffles.",
+      "price": 34.00,
+      "rating": 4.95,
+      "prepTime": 18,
+      "calories": 680,
+      "categoryId": "dinner",
+      "images": ["truffle-pasta-1", "truffle-pasta-2", "truffle-pasta-3"],
+      "ingredients": [
+        "Handmade Fettuccine",
+        "Tiger Shrimp",
+        "Sea Scallops",
+        "Calabrian Chili",
+        "White Wine",
+        "Black Truffles",
+        "Garlic & Butter"
+      ],
+      "nutrition": {
+        "protein": "38g",
+        "carbs": "64g",
+        "fat": "22g",
+        "fiber": "3g"
+      },
+      "tags": ["Spicy", "Seafood", "Signature"],
+      "isVegetarian": false,
+      "isVegan": false,
+      "isSpicy": true,
+      "isPopular": true,
+      "isNewest": true,
+      "isChefRecommended": true,
+      "isAvailable": true,
+      "suggestedMeals": ["margherita-pizza", "cold-brew-tonic", "chocolate-mousse"]
+    },
+    {
+      "id": "steak",
+      "name": "Prime Aged Ribeye Steak",
+      "description": "28-day dry-aged Prime Ribeye sear-grilled with butter, garlic, and fresh rosemary. Served with potato puree, charred asparagus, and rich red wine reduction.",
+      "price": 42.00,
+      "rating": 4.88,
+      "prepTime": 22,
+      "calories": 920,
+      "categoryId": "dinner",
+      "images": ["steak-1", "steak-2", "steak-3"],
+      "ingredients": [
+        "Dry-aged Ribeye",
+        "Yukon Gold Potatoes",
+        "Asparagus",
+        "Rosemary",
+        "Garlic",
+        "Red Wine Reduction",
+        "Grass-fed Butter"
+      ],
+      "nutrition": {
+        "protein": "62g",
+        "carbs": "28g",
+        "fat": "58g",
+        "fiber": "4g"
+      },
+      "tags": ["Gluten-Free", "Rich", "High-Protein"],
+      "isVegetarian": false,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": false,
+      "isAvailable": true,
+      "suggestedMeals": ["truffle-pasta", "margherita-pizza", "chocolate-mousse"]
+    },
+    {
+      "id": "mango-smoothie",
+      "name": "Tropical Mango Cardamom Smoothie",
+      "description": "Creamy puree of organic mangoes, coconut milk, banana, freshly ground cardamom, ginger, topped with toasted coconut shreds and chia seeds.",
+      "price": 9.50,
+      "rating": 4.6,
+      "prepTime": 5,
+      "calories": 240,
+      "categoryId": "beverages",
+      "images": ["mango-smoothie-1", "mango-smoothie-2", "mango-smoothie-3"],
+      "ingredients": [
+        "Organic Mango",
+        "Coconut Milk",
+        "Banana",
+        "Cardamom",
+        "Ginger Juice",
+        "Toasted Coconut",
+        "Chia Seeds"
+      ],
+      "nutrition": {
+        "protein": "3g",
+        "carbs": "42g",
+        "fat": "6g",
+        "fiber": "7g"
+      },
+      "tags": ["Vegan", "Vegetarian", "Gluten-Free", "Refreshing"],
+      "isVegetarian": true,
+      "isVegan": true,
+      "isSpicy": false,
+      "isPopular": false,
+      "isNewest": false,
+      "isAvailable": true,
+      "suggestedMeals": ["avocado-toast", "kale-salad", "lemon-tart"]
+    },
+    {
+      "id": "cold-brew-tonic",
+      "name": "Citrus Espresso Tonic",
+      "description": "Slow-steeped cold brew coffee layered over premium dry tonic water, fresh blood orange juice, served over ice and garnished with a charred rosemary sprig.",
+      "price": 8.00,
+      "rating": 4.75,
+      "prepTime": 4,
+      "calories": 60,
+      "categoryId": "beverages",
+      "images": ["cold-brew-tonic-1", "cold-brew-tonic-2", "cold-brew-tonic-3"],
+      "ingredients": [
+        "Single-origin Espresso",
+        "Fever-Tree Tonic Water",
+        "Blood Orange",
+        "Fresh Rosemary",
+        "Ice"
+      ],
+      "nutrition": {
+        "protein": "1g",
+        "carbs": "14g",
+        "fat": "0g",
+        "fiber": "0g"
+      },
+      "tags": ["Vegan", "Vegetarian", "Caffeinated"],
+      "isVegetarian": true,
+      "isVegan": true,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": true,
+      "isAvailable": true,
+      "suggestedMeals": ["brioche-toast", "turkey-club", "chocolate-mousse"]
+    },
+    {
+      "id": "chocolate-mousse",
+      "name": "Double Dark Chocolate Mousse",
+      "description": "A velvety blend of 72% Valrhona dark chocolate and sea salt mousse, layered with espresso-soaked chocolate crumbles and finished with gold leaf.",
+      "price": 12.00,
+      "rating": 4.95,
+      "prepTime": 6,
+      "calories": 420,
+      "categoryId": "desserts",
+      "images": ["chocolate-mousse-1", "chocolate-mousse-2", "chocolate-mousse-3"],
+      "ingredients": [
+        "Valrhona 72% Chocolate",
+        "Organic Heavy Cream",
+        "Espresso",
+        "Sea Salt",
+        "Cocoa Powder",
+        "Edible Gold Leaf"
+      ],
+      "nutrition": {
+        "protein": "5g",
+        "carbs": "38g",
+        "fat": "27g",
+        "fiber": "5g"
+      },
+      "tags": ["Vegetarian", "Decadent", "Best Seller"],
+      "isVegetarian": true,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": true,
+      "isNewest": false,
+      "isChefRecommended": true,
+      "isAvailable": true,
+      "suggestedMeals": ["steak", "truffle-pasta", "cold-brew-tonic"]
+    },
+    {
+      "id": "lemon-tart",
+      "name": "Meyer Lemon Meringue Tart",
+      "description": "Crisp almond pastry crust filled with tangy Meyer lemon curd, crowned with toasted Swiss meringue peaks and lemon zest micro-curls.",
+      "price": 11.50,
+      "rating": 4.8,
+      "prepTime": 8,
+      "calories": 360,
+      "categoryId": "desserts",
+      "images": ["lemon-tart-1", "lemon-tart-2", "lemon-tart-3"],
+      "ingredients": [
+        "Meyer Lemon Curd",
+        "Almond Pastry Shell",
+        "Egg Whites",
+        "Sugar",
+        "Lemon Zest"
+      ],
+      "nutrition": {
+        "protein": "4g",
+        "carbs": "48g",
+        "fat": "16g",
+        "fiber": "2g"
+      },
+      "tags": ["Vegetarian", "Tart", "Classic"],
+      "isVegetarian": true,
+      "isVegan": false,
+      "isSpicy": false,
+      "isPopular": false,
+      "isNewest": true,
+      "isAvailable": true,
+      "suggestedMeals": ["turkey-club", "margherita-pizza", "mango-smoothie"]
+    }
+  ]
+}

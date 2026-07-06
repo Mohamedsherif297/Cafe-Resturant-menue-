@@ -1,0 +1,91 @@
+.category-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.category-card:focus-visible {
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.35);
+}
+
+.category-card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.category-icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  transition: var(--transition-smooth);
+}
+
+.category-icon-svg {
+  transition: transform 0.5s var(--transition-bounce);
+}
+
+.category-card:hover .category-icon-svg {
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* Customized backgrounds for categories */
+.icon-breakfast { background: rgba(245, 158, 11, 0.08); color: #f59e0b; }
+.icon-lunch { background: rgba(34, 197, 94, 0.08); color: #22c55e; }
+.icon-dinner { background: rgba(239, 68, 68, 0.08); color: #ef4444; }
+.icon-beverages { background: rgba(59, 130, 246, 0.08); color: #3b82f6; }
+.icon-desserts { background: rgba(168, 85, 247, 0.08); color: #a855f7; }
+
+[data-theme='dark'] .icon-breakfast { background: rgba(245, 158, 11, 0.15); }
+[data-theme='dark'] .icon-lunch { background: rgba(34, 197, 94, 0.15); }
+[data-theme='dark'] .icon-dinner { background: rgba(239, 68, 68, 0.15); }
+[data-theme='dark'] .icon-beverages { background: rgba(59, 130, 246, 0.15); }
+[data-theme='dark'] .icon-desserts { background: rgba(168, 85, 247, 0.15); }
+
+.category-name {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.category-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+.category-cta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  transition: var(--transition-smooth);
+}
+
+.category-card:hover .category-cta {
+  transform: translateX(4px);
+}
